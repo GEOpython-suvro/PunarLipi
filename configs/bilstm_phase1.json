@@ -1,0 +1,22 @@
+{
+  "torso": "lstm",
+  "layers": 2,
+  "d_char": 192,
+  "d_word": 128,
+  "d_pos": 192,
+  "d_head": 384,
+  "batch_size": 16,
+  "unknown_length_prob": 0.2,
+  "clip_prob": 0.5,
+  "line_swap_prob": 0.2,
+  "word_delete_prob": 0.2,
+  "mask_rate_max": 0.3,
+  "span_ratio": 0.6,
+  "eval_every": 2000,
+  "max_hours": 1.0,
+  "workers": 2,
+  "char_unit": "grapheme",
+  "optimizer": "lamb",
+  "lr": 0.002,
+  "warmup": 1000
+}

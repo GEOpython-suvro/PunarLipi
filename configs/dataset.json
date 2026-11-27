@@ -1,0 +1,23 @@
+{
+  "seed": 1729,
+  "split_fractions": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test": 0.1
+  },
+  "boundary_guard_lines": 2,
+  "encoder_max_tokens": 768,
+  "decoder_max_tokens": 128,
+  "minimum_window_codepoints": 50,
+  "word_min_frequency": 11,
+  "near_duplicate_word_shingle_size": 5,
+  "near_duplicate_jaccard_threshold": 0.8,
+  "evaluation_replicates": 3,
+  "span_graphemes_max": 10,
+  "tasks": [
+    "partial_letter",
+    "partial_word",
+    "whole_word_gap",
+    "contiguous_span"
+  ]
+}
