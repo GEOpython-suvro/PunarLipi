@@ -23,7 +23,7 @@ The ByT5 configuration uses the default arguments of `finetuning/train_byt5.py`.
 
 **Size.** The transcription contains 1,952,876 code points across 60,576 verse lines, 508 theme sections and 874 page markers. It includes 406 damage tags.
 
-**Format.** An example is provided in `data/sample_page.txt`, which contains page 330 of the transcription. Each verse occupies a separate line. Chapter and theme headings use `[Chapter: ...]` and `[Theme: ...]`, respectively. Page endings are marked as `[page N ends here]`. Illegible text is marked with `[lu]` for a single letter, `[wu]` for part of a word and `[gap]` for a longer loss. Where known, the number of missing letters (`u`) and code points (`cp`) is included. For example, `[wu:u=2,cp=4]`. The complete transcription is not included in this repository.
+**Format.** An example is available in `data/sample_page.txt`. It includes page 330 and excerpts from pages 381 and 817, which contain damage tags. Each verse occupies a separate line. Chapter and theme headings use `[Chapter: ...]` and `[Theme: ...]`, respectively. Page endings are marked as `[page N ends here]`. Illegible text is marked with `[lu]` for a single letter, `[wu]` for part of a word and `[gap]` for a longer loss. Where known, the number of missing letters (`u`) and code points (`cp`) is included. For example, `[wu:u=2,cp=4]`. The complete transcription is not included in this repository.
 
 **Preprocessing.** The dataset is prepared by `prepare_dataset.py` using `configs/dataset.json`. The script performs the following steps:
 
