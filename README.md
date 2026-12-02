@@ -61,3 +61,6 @@ python analysis.py --results results/test
 ```
 
 For unknown-length gaps, set `--regime unknown_length` in both `predict.py` and `combine.py`. Provide the corresponding beam file and use the weights `0.5 0.5 0 2 0 0.5`.
+
+## License
+The code is released under the MIT License (see `LICENSE`).
