@@ -6,14 +6,14 @@
 
 | Path | Purpose | Paper section |
 |---|---|---|
-| `prepare_dataset.py`, `punarlipi/corpus.py` | Builds the benchmark from the transcription | III |
-| `punarlipi/model.py` | The network | IV-A to IV-C |
-| `punarlipi/data.py`, `train.py` | Training samples and the training loop | IV-D |
-| `punarlipi/decoding.py`, `predict.py` | Beam search for known and unknown gap lengths | IV-E |
-| `combine.py`, `punarlipi/ngram.py` | PunarLipi-C | IV-F |
-| `ngram_baseline.py`, `finetuning/` | Baselines | V-A |
-| `punarlipi/evaluation.py`, `analysis.py` | Metrics, confidence intervals, significance tests and calibration | V-B, VI |
-| `configs/` | Settings of the reported runs | V-C |
+| `prepare_dataset.py`, `punarlipi/corpus.py` | Builds the benchmark from the transcription | 3.1 |
+| `punarlipi/model.py` | The network | 3.2.1 to 3.2.3 |
+| `punarlipi/data.py`, `train.py` | Training samples and the training loop | 3.2.4 |
+| `punarlipi/decoding.py`, `predict.py` | Beam search for known and unknown gap lengths | 3.2.5 |
+| `combine.py`, `punarlipi/ngram.py` | PunarLipi-C | 3.2.6 |
+| `ngram_baseline.py`, `finetuning/` | Baselines | 3.3.1 |
+| `punarlipi/evaluation.py`, `analysis.py` | Metrics, confidence intervals, significance tests and calibration | 3.3.2, 4 |
+| `configs/` | Settings of the reported runs | 3.3.3 |
 
 The ByT5 configuration uses the default arguments of `finetuning/train_byt5.py`. The PunarLipi-C weights selected on the validation set are specified in the commands below.
 
