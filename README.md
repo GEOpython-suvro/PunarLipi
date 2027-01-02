@@ -1,6 +1,6 @@
 # PunarLipi
 
-*PunarLipi: Restoring Missing Characters in Classical Bengali Verse with Deep Neural Networks*.
+*Restoring Missing Text in Classical Manuscripts with Deep Neural Networks to support Literary Heritage Preservation*.
 
 ## Files
 
